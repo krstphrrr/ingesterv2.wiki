@@ -10,4 +10,4 @@ order of operations for main:
 
 3. update_projects function
 
-![main function](https://user-images.githubusercontent.com/42949874/116160755-d8b28d80-a6af-11eb-97c8-bea865c10a33.png)
+![main function](https://user-images.githubusercontent.com/42949874/116161983-0ef10c80-a6b2-11eb-9e9c-f47b4d295fdd.png)
