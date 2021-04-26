@@ -4,7 +4,7 @@ each.
 
 arguments: folder containing the dimas, projectkey, development boolean(is it development - true, or production - false, postgres boolean ( send to postgres - true, or save locally as csv's - false)
 
-secuence of operations:
+sequence of operations:
 
 1. **table_collector** gathers all the tables inside the dima file
 
