@@ -9,3 +9,5 @@ order of operations for main:
 2. batch_looper function 
 
 3. update_projects function
+
+![main function](https://user-images.githubusercontent.com/42949874/116160755-d8b28d80-a6af-11eb-97c8-bea865c10a33.png)
